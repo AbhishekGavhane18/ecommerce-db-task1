@@ -1,14 +1,16 @@
-# ecommerce-db-task1
+# E-Commerce Database Schema (Task 1)
 
-This repo contains the E-Commerce database schema and ER diagram for Task 1.
+This repository contains my submission for Task 1 in the E-Commerce domain.
 
-## Files
+## Deliverables
 
-- `create_schema.sql` — SQL script to create the schema.
-- `E_commerce_ER_Diagram.png` — ER diagram exported from MySQL Workbench.
-- `screenshots/` — Workbench screenshots (run results, reverse-engineer wizard, etc.)
+- `create_schema.sql` → SQL script to create the normalized E-Commerce database schema.
+- `E_commerce_ER_Diagram.png` → ER diagram exported from MySQL Workbench.
+- `screenshots/` → MySQL Workbench screenshots showing schema execution and diagram.
 
-## How to run
+## How to Run
 
-1. Open MySQL Workbench and connect to your server.
-2. Open `create_schema.sql` and execute all statements.
+1. Open MySQL Workbench.
+2. Connect to your MySQL server.
+3. Open and execute `create_schema.sql`.
+4. Refresh schemas to see the `ecommerce_db` database with all tables.
