@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# editor files
+.vscode/
+.idea/
+
+# Python artifacts (if any)
+__pycache__/
+*.pyc
